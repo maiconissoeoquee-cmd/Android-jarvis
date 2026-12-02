@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/bg" android:fitsSystemWindows="true"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="20dp">
+        <Button
+            android:id="@+id/btnBack" android:layout_width="wrap_content"
+            android:layout_height="42dp" android:background="@drawable/bg_panel"
+            android:text="← VOLTAR" android:textColor="@color/text_primary" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="22dp" android:text="Configurações do JARVIS"
+            android:textColor="@color/text_primary" android:textSize="25sp"
+            android:textStyle="bold" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:lineSpacingExtra="4dp"
+            android:text="Conecte um provedor de IA compatível com a API de chat completions. Os comandos locais funcionam mesmo sem preencher estes campos."
+            android:textColor="@color/text_secondary" android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="URL BASE DO PROVEDOR"
+            android:textColor="@color/cyan" android:textSize="11sp" android:textStyle="bold" />
+        <EditText
+            android:id="@+id/inputEndpoint" android:layout_width="match_parent"
+            android:layout_height="52dp" android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input" android:hint="https://api.openai.com/v1"
+            android:inputType="textUri" android:padding="12dp"
+            android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="MODELO"
+            android:textColor="@color/cyan" android:textSize="11sp" android:textStyle="bold" />
+        <EditText
+            android:id="@+id/inputModel" android:layout_width="match_parent"
+            android:layout_height="52dp" android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input" android:hint="gpt-4o-mini"
+            android:inputType="text" android:padding="12dp"
+            android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="18dp" android:text="CHAVE DE API"
+            android:textColor="@color/cyan" android:textSize="11sp" android:textStyle="bold" />
+        <EditText
+            android:id="@+id/inputApiKey" android:layout_width="match_parent"
+            android:layout_height="52dp" android:layout_marginTop="8dp"
+            android:background="@drawable/bg_input"
+            android:hint="Cole sua chave. Ela não será exibida depois de salvar."
+            android:inputType="textPassword" android:padding="12dp"
+            android:textColor="@color/text_primary" android:textColorHint="@color/text_secondary"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/btnSave" android:layout_width="match_parent"
+            android:layout_height="52dp" android:layout_marginTop="24dp"
+            android:background="@drawable/bg_button" android:text="SALVAR CONFIGURAÇÕES"
+            android:textColor="@color/cyan" android:textStyle="bold" />
+        <Button
+            android:id="@+id/btnClearKey" android:layout_width="match_parent"
+            android:layout_height="48dp" android:layout_marginTop="8dp"
+            android:background="@drawable/bg_panel" android:text="APAGAR CHAVE SALVA"
+            android:textColor="@color/text_primary" />
+        <TextView
+            android:id="@+id/txtSettingsStatus" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:textColor="@color/cyan" android:textSize="13sp" />
+        <TextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:background="@drawable/bg_panel"
+            android:lineSpacingExtra="4dp" android:padding="16dp"
+            android:text="PRIVACIDADE\nA chave é criptografada com uma chave mantida pelo Android Keystore. Perguntas enviadas à IA são transmitidas ao provedor informado por você. Não compartilhe sua chave e use somente provedores em que confia."
+            android:textColor="@color/text_secondary" android:textSize="13sp" />
+    </LinearLayout>
+</ScrollView>
